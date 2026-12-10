@@ -1,0 +1,1059 @@
+{
+  "meshes": {
+    "Simulation/SO100/assets/Base.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.05546249821782112,
+          0.024900000542402267,
+          0.08349644392728806
+        ],
+        "aabb_min": [
+          -0.05546249821782112,
+          -0.07100000232458115,
+          -1.2012782558179935e-17
+        ],
+        "area": 0.0683052954958653,
+        "centroid": [
+          1.8523668891184191e-06,
+          -0.016153361029778233,
+          0.027914017604042995
+        ],
+        "digest": "ba54018f8b42b61ed5b207c003082eb2472081ea8479a71136b6f18f75121dac",
+        "triangles": 8868
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.4267074015832106,
+        14.784467004073955,
+        20.380230962911842
+      ],
+      "normals": "smoothed",
+      "sha256": "0df765e82ff8e2544577eb6e7e219ac17b24a775f28161564f814941cc1904b7",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Base.stl",
+      "source_sha256": "bb8afb0303c0125f265a797625cfaf646ac214d5d2dc9c986348c415755e2a74"
+    },
+    "Simulation/SO100/assets/Base_Motor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.012400000356137753,
+          -0.009999999776482582,
+          0.06629999727010727
+        ],
+        "aabb_min": [
+          -0.012400000356137753,
+          -0.055399999022483826,
+          0.02669999934732914
+        ],
+        "area": 0.008539773568366917,
+        "centroid": [
+          -1.913201551279839e-10,
+          -0.0342764524174953,
+          0.045939121281630704
+        ],
+        "digest": "5b0b832030bce97732ca05a1c99abb366c6681c4eb738a73fa7ffa844bdfe28f",
+        "triangles": 3084
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0007675420331394758,
+        14.999984975506559,
+        16.460579417273436
+      ],
+      "normals": "smoothed",
+      "sha256": "82fcb1c2c062ab7f7ba12fe895359992a51e5842c8f935181f729f8c58713a13",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Base_Motor.stl",
+      "source_sha256": "aac4485d448eca418d2a93df3f78f449bd59b21ec1af2a579171819fd44ea576"
+    },
+    "Simulation/SO100/assets/Fixed_Jaw.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03519999980926514,
+          6.820160880494086e-09,
+          0.023999998345971107
+        ],
+        "aabb_min": [
+          -0.030000001192092896,
+          -0.10637500137090683,
+          -0.02399999462068081
+        ],
+        "area": 0.019685835658614897,
+        "centroid": [
+          0.010789178356220506,
+          -0.02954918886147857,
+          0.0003675500530285232
+        ],
+        "digest": "6cfc84212ec3e1bcbe48c355dbea3c7bfb733df4f48b56761897623f91649a82",
+        "triangles": 5290
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.48474364628832,
+        14.933162634172247,
+        19.01988976378372
+      ],
+      "normals": "smoothed",
+      "sha256": "169cb62615d3facdd06ef94227f51ba97abfe173d6a44fdbba0006dda12a9e91",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Fixed_Jaw.stl",
+      "source_sha256": "5528867073033eaa4c27a8087180954f3f0635bd69d517d5cace92f01dd266b2"
+    },
+    "Simulation/SO100/assets/Fixed_Jaw_Motor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.014999999664723873,
+          -0.012000002898275852,
+          0.020300010219216347
+        ],
+        "aabb_min": [
+          -0.030400000512599945,
+          -0.03680000454187393,
+          -0.019300004467368126
+        ],
+        "area": 0.008539527618647043,
+        "centroid": [
+          -0.009277100670060028,
+          -0.024400000317333317,
+          -6.133462242154291e-05
+        ],
+        "digest": "1a8c3a31bf3836c1e73423fb9baf4b72ca4edafef61c0fb8a0232f6014fe9018",
+        "triangles": 3036
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0007125297364770857,
+        14.998804892935672,
+        15.863408571753514
+      ],
+      "normals": "smoothed",
+      "sha256": "17dc73ec28e3541a23a1333292f30ac29f3d47c9f0658bb2cccdfc7251b1c8b3",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Fixed_Jaw_Motor.stl",
+      "source_sha256": "0321bfb902d5a119c4f2a934ab4be7e9ea8c93a02e1685f066f99c24a5ca3ecf"
+    },
+    "Simulation/SO100/assets/Lower_Arm.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.026100000366568565,
+          0.02189999632537365,
+          0.1186998188495636
+        ],
+        "aabb_min": [
+          -0.035099998116493225,
+          -0.015000003390014172,
+          -0.012000002898275852
+        ],
+        "area": 0.03316750841733625,
+        "centroid": [
+          -0.002553067119757569,
+          0.0005536095464842787,
+          0.0696539403284528
+        ],
+        "digest": "cf820dd58f21fb7432f7b6fe23d6d00aceff6c5f455ca69533ca2d109cb375a8",
+        "triangles": 6942
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.076471711985812,
+        14.931720064180503,
+        19.08972326428071
+      ],
+      "normals": "smoothed",
+      "sha256": "d51ed616707337c7282ea32d60e814c2ba77ff397bd74855ff6b2d93c909e595",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Lower_Arm.stl",
+      "source_sha256": "a04511bc65cbb702b2d6023764de947888b06a09fbf272803f39c22724329a3e"
+    },
+    "Simulation/SO100/assets/Lower_Arm_Motor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01979999989271164,
+          0.01759999804198742,
+          0.14509981870651245
+        ],
+        "aabb_min": [
+          -0.01979999989271164,
+          -0.00720000546425581,
+          0.09969981014728546
+        ],
+        "area": 0.008539527262302525,
+        "centroid": [
+          0.0005613284491388769,
+          0.005199998205817366,
+          0.12397691353038935
+        ],
+        "digest": "af37b468b6edb298d97526f19324912acda4b807e57c22a9007a77322713b469",
+        "triangles": 3036
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0009330191378073239,
+        14.999244227795428,
+        15.860782616486253
+      ],
+      "normals": "smoothed",
+      "sha256": "d415a59ec59aa6cec41b295cc392bc2eb299790027a0c638bb28998e2f10bbcb",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Lower_Arm_Motor.stl",
+      "source_sha256": "07368fa4c50dea70e8157accee71072120c0cb374f672c85aba1d081702bc476"
+    },
+    "Simulation/SO100/assets/Moving_Jaw.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.009999998845160007,
+          0.009955084882676601,
+          0.02410000003874302
+        ],
+        "aabb_min": [
+          -0.012299999594688416,
+          -0.0820000022649765,
+          -0.023900000378489494
+        ],
+        "area": 0.008450257194069407,
+        "centroid": [
+          -0.0014661666644951055,
+          -0.026408414878958997,
+          0.00024070212119179382
+        ],
+        "digest": "604d46044b2bc5074c0852e46c44d849253d06ed974f10d4799c3a6530e663fb",
+        "triangles": 3542
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        7.167076753252708,
+        14.935889230065277,
+        19.414847423672896
+      ],
+      "normals": "smoothed",
+      "sha256": "099b791c02c41cde469510cda1b1760ed7961038f932bea882da6761684b48f2",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Moving_Jaw.stl",
+      "source_sha256": "6d9c923024c75e6f0a8d8300317c4d8a17dd49880260cbc60b7fe5e0c6dadfa8"
+    },
+    "Simulation/SO100/assets/Rotation_Pitch.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.026100000366568565,
+          0.08629999309778214,
+          0.05079999938607216
+        ],
+        "aabb_min": [
+          -0.02630000002682209,
+          -8.940695406245425e-11,
+          -0.012000000104308128
+        ],
+        "area": 0.02919961837134566,
+        "centroid": [
+          -6.980468754196372e-05,
+          0.0523567226928999,
+          0.028295310365344477
+        ],
+        "digest": "d9a67b9ba6b736f1f99542da6329fef5aa9cee34684a191847c9130d31813e72",
+        "triangles": 6950
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.623936982192081,
+        14.932661596663952,
+        17.816773480930276
+      ],
+      "normals": "smoothed",
+      "sha256": "fccbc31b5568c5058d77292d99f56bd16cbdf712d8f2a28b772c37807599519a",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Rotation_Pitch.stl",
+      "source_sha256": "4a1476f57d28d2c065bc0ede6a674cb3ebacf1193372916ef1e0ff32eeb92cf0"
+    },
+    "Simulation/SO100/assets/Rotation_Pitch_Motor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01979999989271164,
+          0.11269999295473099,
+          0.0430000014603138
+        ],
+        "aabb_min": [
+          -0.01979999989271164,
+          0.06729999929666519,
+          0.018200000748038292
+        ],
+        "area": 0.008539777256169695,
+        "centroid": [
+          0.0005608708981062198,
+          0.09157645546891345,
+          0.03060000052079228
+        ],
+        "digest": "810e3776aba62f3683397870e659d1f733077106f00a9552d4722d85d749b6aa",
+        "triangles": 3084
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0011904779826899098,
+        14.999839827284621,
+        16.46059412931707
+      ],
+      "normals": "smoothed",
+      "sha256": "0a06b273f47b591a549919f47f4d5c4ca46ff52e6a773496861035ab0b91017f",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Rotation_Pitch_Motor.stl",
+      "source_sha256": "f4fbcf18d8f2e91d12a767c1679430140dce0c81ea1478cc153bfce3a162db61"
+    },
+    "Simulation/SO100/assets/Upper_Arm.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03490000218153,
+          0.13016997277736664,
+          0.015999997034668922
+        ],
+        "aabb_min": [
+          -0.035099998116493225,
+          -0.011912507005035877,
+          -0.012000000104308128
+        ],
+        "area": 0.029295467600931244,
+        "centroid": [
+          3.2888385769253004e-06,
+          0.06060100690343,
+          -0.0007281297012703366
+        ],
+        "digest": "9cec9a1e774e340a15c93a755583c78929e6ed67650f3d88cbe7dd7a4f0023a1",
+        "triangles": 4302
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        6.488880238044887,
+        14.932038412805563,
+        19.07385099232884
+      ],
+      "normals": "smoothed",
+      "sha256": "7c3f2cc962b3490c31ecd73a6aebf7c094ada0c1367a15f54f55d5b21f13ead7",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Upper_Arm.stl",
+      "source_sha256": "d97ad37c90400fe39bb2d5ace8b4290f3d1262e13f1d4f166494421752d5f3b7"
+    },
+    "Simulation/SO100/assets/Upper_Arm_Motor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01979999989271164,
+          0.1249699741601944,
+          0.03819999843835831
+        ],
+        "aabb_min": [
+          -0.01979999989271164,
+          0.10016997158527374,
+          -0.007200001273304224
+        ],
+        "area": 0.008539784460375734,
+        "centroid": [
+          0.0005614939040541953,
+          0.11256951997425808,
+          0.017076293727069695
+        ],
+        "digest": "83f55f5ac412f4ad6232aa8b59a7eb4f3da1117e2789c797bffad43fbd79839b",
+        "triangles": 3044
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0007775347111766277,
+        14.999244227795428,
+        15.862292200536364
+      ],
+      "normals": "smoothed",
+      "sha256": "87ee67a3247180523c14191af675142c6d287dc6475fb3d45d3309c5ee9135ee",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Upper_Arm_Motor.stl",
+      "source_sha256": "bafdb2cb9e9a884e62b5fbf15b1f706a65771da82764dbe703df128d9f34d723"
+    },
+    "Simulation/SO100/assets/Wrist_Pitch_Roll.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.028075294569134712,
+          0.012000005692243576,
+          0.016000011935830116
+        ],
+        "aabb_min": [
+          -0.03519999980926514,
+          -0.06240000203251839,
+          -0.015999993309378624
+        ],
+        "area": 0.018658627843226503,
+        "centroid": [
+          -0.007361766110356872,
+          -0.027611913159905317,
+          7.371501768697379e-06
+        ],
+        "digest": "8cb34407fdbd61e00448b2796f46a71fbe8d6da2863750d143b9c9811022bb3d",
+        "triangles": 6832
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        5.860786954689289,
+        13.239807139168217,
+        17.603381254065248
+      ],
+      "normals": "smoothed",
+      "sha256": "ee5beab9ddb70fbdcdb36f1ab26f39be87324c0cc6354dd1612c36cb4a9cdf4f",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Wrist_Pitch_Roll.stl",
+      "source_sha256": "58e83ce1c8b24e1fa3a79672ea965ea4143986c81a21386dcd6da1cbcfdc94bb"
+    },
+    "Simulation/SO100/assets/Wrist_Pitch_Roll_Motor.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.010199999436736107,
+          -0.02300000563263893,
+          0.012400010600686073
+        ],
+        "aabb_min": [
+          -0.03519999980926514,
+          -0.06260000914335251,
+          -0.012400006875395775
+        ],
+        "area": 0.00785200724277036,
+        "centroid": [
+          -0.011879828970027456,
+          -0.04368293610907472,
+          1.6206573284543835e-07
+        ],
+        "digest": "b40461bbb42c88e7b957dc14c749d5ac10c7abb635d8af5dc3f5bb681e1f6423",
+        "triangles": 2672
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0011691332035640085,
+        14.999661959268238,
+        16.460531709835085
+      ],
+      "normals": "smoothed",
+      "sha256": "a57c9dff48e9ff3b8176e01ae13c64680481c0764b11e5febe0b09d7549413e0",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO100/assets/Wrist_Pitch_Roll_Motor.stl",
+      "source_sha256": "89ac3fb1d2536fa4f7c40e7449be4b934d7d776f9cd0453c842767f980ff6c18"
+    },
+    "Simulation/SO101/assets/Handle_SO101.glb": {
+      "geometry": {
+        "aabb_max": [
+          -0.0057543604634702206,
+          0.012500000186264515,
+          0.09676816314458847
+        ],
+        "aabb_min": [
+          -0.0938785970211029,
+          -0.012500000186264515,
+          0.03670041635632515
+        ],
+        "area": 0.010826794204282585,
+        "centroid": [
+          -0.046983419853567535,
+          1.8384329337483087e-06,
+          0.06549452352751631
+        ],
+        "digest": "47820bd3b754f4efe1c5024fde991262c9f18ee9c7d4972a6c0e34a644d29a97",
+        "triangles": 9452
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.857624965033888,
+        7.298354317166785,
+        14.622120315396742
+      ],
+      "normals": "smoothed",
+      "sha256": "5e4d3ab9596821ff1d709f99d32109aedc1d8daea5935b433037db237d9ddb54",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/Handle_SO101.stl",
+      "source_sha256": "a69b004691392cf0130b32ed9da5cc0c5fee49c2c8abee6ca27bf88e2a11347d"
+    },
+    "Simulation/SO101/assets/Trigger_SO101.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.009995867498219013,
+          0.009999999776482582,
+          0.006000000052154064
+        ],
+        "aabb_min": [
+          -0.031996455043554306,
+          -0.050996869802474976,
+          -0.026000000536441803
+        ],
+        "area": 0.005744928406554449,
+        "centroid": [
+          -0.010447941982486003,
+          -0.020823569416568845,
+          -0.009022367912863441
+        ],
+        "digest": "661474573e7581d58efe244a17fd8cfff52a86a70ab0b7e80548c90572d45668",
+        "triangles": 28234
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.5809917132637317,
+        4.436200265213665,
+        8.55235827939891
+      ],
+      "normals": "smoothed",
+      "sha256": "016614e1f54c7c8621e56b768f780e3d0754aba52add08e93ef9e67136752b0f",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/Trigger_SO101.stl",
+      "source_sha256": "7122e0c476e69689eaf18441ecd36f5cf5cdca4d7033c15e5238a9b788e9d71a"
+    },
+    "Simulation/SO101/assets/Wrist_Roll_SO101.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.029999999329447746,
+          0.02800000086426735,
+          0.04184999689459801
+        ],
+        "aabb_min": [
+          -0.03519999980926514,
+          -0.024000000208616257,
+          -0.0010000000474974513
+        ],
+        "area": 0.01418540264909817,
+        "centroid": [
+          -0.006672929057950932,
+          -0.00018646411575765925,
+          0.017014673372021297
+        ],
+        "digest": "4f3ecd326630b27fa432679d5ad2280e13f6d125b9d5e28900c14fc4340702e0",
+        "triangles": 13916
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.133127045549004,
+        3.088270019335256,
+        7.754219466206895
+      ],
+      "normals": "smoothed",
+      "sha256": "8b1b50dfe56b0ec366c3b474aa94897aae1cac846f3ab45fae3d6d5c86ccfa66",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/Wrist_Roll_SO101.stl",
+      "source_sha256": "db20e6ac7c08cf8d75692a38db5a217011c97c0ab5d73c248296535df81e39b7"
+    },
+    "Simulation/SO101/assets/base_motor_holder_so101_v1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.025297433137893677,
+          0.06949999928474426,
+          0.05939999967813492
+        ],
+        "aabb_min": [
+          -0.022350000217556953,
+          0.038100000470876694,
+          -0.020800000056624413
+        ],
+        "area": 0.013304618575752077,
+        "centroid": [
+          0.00044916174007369786,
+          0.051194348035467456,
+          0.01150272371808025
+        ],
+        "digest": "c656b475225a8ef8ab49c9a4b70c0a260d1663f4330a199e20b5f8f130a655fd",
+        "triangles": 37540
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.0076225243177994,
+        3.3884898295001964,
+        5.8344794699583575
+      ],
+      "normals": "smoothed",
+      "sha256": "b2346b2a3e6336abe48431b39471a836b423b74a2c7d2ba0ce7ae52390d41a40",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/base_motor_holder_so101_v1.stl",
+      "source_sha256": "8cd2f241037ea377af1191fffe0dd9d9006beea6dcc48543660ed41647072424"
+    },
+    "Simulation/SO101/assets/base_so101_v2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.05546249821782112,
+          0.07199999690055847,
+          0.07100000232458115
+        ],
+        "aabb_min": [
+          -0.05546249821782112,
+          2.918672248330978e-16,
+          -0.01600000075995922
+        ],
+        "area": 0.049298537833363416,
+        "centroid": [
+          -1.0500046140220547e-05,
+          0.019024631888687648,
+          0.019044926494387274
+        ],
+        "digest": "14e0a90dcaaf1c3e14998eb2762a0adb07097a8f3a8d42b73a8a61345adbd4a5",
+        "triangles": 9430
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        3.7356796925500224,
+        8.40537685482415,
+        11.946666424268345
+      ],
+      "normals": "smoothed",
+      "sha256": "ed4d73c344b684bc82fab081d9f4b2a8371090ce6e02600134612b1e23234bc3",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/base_so101_v2.stl",
+      "source_sha256": "bb12b7026575e1f70ccc7240051f9d943553bf34e5128537de6cd86fae33924d"
+    },
+    "Simulation/SO101/assets/motor_holder_so101_base_v1.glb": {
+      "geometry": {
+        "aabb_max": [
+          -0.025849906727671623,
+          -0.017000000923871994,
+          0.026200000196695328
+        ],
+        "aabb_min": [
+          -0.05384990572929382,
+          -0.055097054690122604,
+          -0.028880443423986435
+        ],
+        "area": 0.010046567203892048,
+        "centroid": [
+          -0.039800167548542036,
+          -0.035340561043825214,
+          -0.00013300524148092456
+        ],
+        "digest": "2589bf0e11e8d28651f043b59f7d1aecf39d5b48cc37426f18e9c17efcfa1f98",
+        "triangles": 22585
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.495362826370983,
+        3.421971003992825,
+        5.89312845035557
+      ],
+      "normals": "smoothed",
+      "sha256": "9fd18568bdcabc40fbf53ff6d9c43c19968ae3dbdb9b422551bbdd7236743f76",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/motor_holder_so101_base_v1.stl",
+      "source_sha256": "31242ae6fb59d8b15c66617b88ad8e9bded62d57c35d11c0c43a70d2f4caa95b"
+    },
+    "Simulation/SO101/assets/motor_holder_so101_wrist_v1.glb": {
+      "geometry": {
+        "aabb_max": [
+          -0.025849906727671623,
+          -0.017000000923871994,
+          0.026200000196695328
+        ],
+        "aabb_min": [
+          -0.05384990572929382,
+          -0.05389999970793724,
+          -0.0301909651607275
+        ],
+        "area": 0.010189246959003145,
+        "centroid": [
+          -0.039830775362393454,
+          -0.03528335342603545,
+          -0.000532349704319412
+        ],
+        "digest": "ff3f216b7de948af8049a749a6bc7af5ab84b5ef57493313eda4ba6c60d8af64",
+        "triangles": 21042
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.9888119089893799,
+        3.3937133018952097,
+        6.150200770559536
+      ],
+      "normals": "smoothed",
+      "sha256": "d7c3b9e1f6a13070421e44109867167ed46592c6f72a19cdfd789c2e6b3ffca2",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/motor_holder_so101_wrist_v1.stl",
+      "source_sha256": "887f92e6013cb64ea3a1ab8675e92da1e0beacfd5e001f972523540545e08011"
+    },
+    "Simulation/SO101/assets/moving_jaw_so101_v1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.009997976943850517,
+          0.00999466422945261,
+          0.024000000208616257
+        ],
+        "aabb_min": [
+          -0.012299999594688416,
+          -0.0820000022649765,
+          -0.024000000208616257
+        ],
+        "area": 0.008638721820022071,
+        "centroid": [
+          -0.0013925228312862514,
+          -0.02616592521017806,
+          8.310632426255808e-05
+        ],
+        "digest": "0da1b22037f44efe28afddc5a39269e7e87046a13f8a0b1d907c76d1e62cd622",
+        "triangles": 28270
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.7933138058661355,
+        2.6857906563716507,
+        7.494988147968343
+      ],
+      "normals": "smoothed",
+      "sha256": "f309b8d65025f929bad8093f2979768b0b10257bcc59c0517fd80e8817478047",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/moving_jaw_so101_v1.stl",
+      "source_sha256": "785a9dded2f474bc1d869e0d3dae398a3dcd9c0c345640040472210d2861fa9d"
+    },
+    "Simulation/SO101/assets/rotation_pitch_so101_v1.glb": {
+      "geometry": {
+        "aabb_max": [
+          8.673617379884035e-19,
+          0.0843999981880188,
+          0.023000000044703484
+        ],
+        "aabb_min": [
+          -0.05979999899864197,
+          0.00019999999494757503,
+          -0.023000000044703484
+        ],
+        "area": 0.018187338016051293,
+        "centroid": [
+          -0.039326504273160263,
+          0.04220943150608421,
+          -1.978688574838678e-05
+        ],
+        "digest": "dcd33ef66b0c0f4acd0b8a74b44e550d24ec6588715faad5ef81e3c10a74b9aa",
+        "triangles": 17672
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.4915222371051815,
+        3.4031427518222515,
+        8.058247261656458
+      ],
+      "normals": "smoothed",
+      "sha256": "6386d2e5d747bdc635fe5e1df619e1c3e1529a0661e7092fd7624ea720bb850a",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/rotation_pitch_so101_v1.stl",
+      "source_sha256": "9be900cc2a2bf718102841ef82ef8d2873842427648092c8ed2ca1e2ef4ffa34"
+    },
+    "Simulation/SO101/assets/sts3215_03a_no_horn_v1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.022700000554323196,
+          0.012400000356137753,
+          0.02019999921321869
+        ],
+        "aabb_min": [
+          -0.022700000554323196,
+          -0.012400000356137753,
+          -0.01940000057220459
+        ],
+        "area": 0.007862774393158103,
+        "centroid": [
+          0.0006175376907508877,
+          -3.1981981573788396e-09,
+          0.0012829274032716215
+        ],
+        "digest": "1711c3fd0caf8cce69f6899f049987577cac79a0ffe65512e375e03cb362d0f5",
+        "triangles": 17316
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.5008273921562814,
+        3.4339103055067643,
+        9.791498922605593
+      ],
+      "normals": "smoothed",
+      "sha256": "842ca18b5c7be1084a238d081992b7f1857d7f4c486902dd37bc32adb0a9114e",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/sts3215_03a_no_horn_v1.stl",
+      "source_sha256": "75ef3781b752e4065891aea855e34dc161a38a549549cd0970cedd07eae6f887"
+    },
+    "Simulation/SO101/assets/sts3215_03a_v1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.022700000554323196,
+          0.012400000356137753,
+          0.02019999921321869
+        ],
+        "aabb_min": [
+          -0.022700000554323196,
+          -0.012400000356137753,
+          -0.01940000057220459
+        ],
+        "area": 0.008552895602624178,
+        "centroid": [
+          0.0015763191556893328,
+          -5.110857552323482e-09,
+          -0.00016405545332546798
+        ],
+        "digest": "237afa76e4c9a26d1a2a86622bae1acafdc41b3fe41d4e06579e24a1247af262",
+        "triangles": 19080
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.5004799762881325,
+        3.4213727507672917,
+        9.663551165243165
+      ],
+      "normals": "smoothed",
+      "sha256": "24fbe67d9c30c46bbe592cf131cfdcb2bc54f0b704fc5e70f46f4fb3fb9e154b",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/sts3215_03a_v1.stl",
+      "source_sha256": "a37c871fb502483ab96c256baf457d36f2e97afc9205313d9c5ab275ef941cd0"
+    },
+    "Simulation/SO101/assets/under_arm_so101_v1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.07684990763664246,
+          -0.019999999552965164,
+          0.03020000085234642
+        ],
+        "aabb_min": [
+          -0.05384990572929382,
+          -0.04399999976158142,
+          -0.03420000150799751
+        ],
+        "area": 0.022686368278244932,
+        "centroid": [
+          0.00885380491736176,
+          -0.031233142317321418,
+          0.00044450112823782577
+        ],
+        "digest": "8f9342032bb016c851954aee8d3f25a101a0c0801125c53370aec3983dc569ff",
+        "triangles": 39516
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.0384608884286717,
+        3.357193924088791,
+        6.067045930419387
+      ],
+      "normals": "smoothed",
+      "sha256": "aa5dc7fa8817008a4697aa9c1a4980c177f74220a2bc5059c4dd305739d5eae3",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/under_arm_so101_v1.stl",
+      "source_sha256": "d01d1f2de365651dcad9d6669e94ff87ff7652b5bb2d10752a66a456a86dbc71"
+    },
+    "Simulation/SO101/assets/upper_arm_so101_v1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.0770849883556366,
+          0.02449999935925007,
+          0.031700000166893005
+        ],
+        "aabb_min": [
+          -0.06508498638868332,
+          -1.6566609195578508e-16,
+          -0.035599999129772186
+        ],
+        "area": 0.02791767239005654,
+        "centroid": [
+          0.002083475360019079,
+          0.011131267110974423,
+          -0.00024515375977582463
+        ],
+        "digest": "f0c84b09ef71498b18693d66648d2db02764b13b3a8b79b6acdef6109c6f9221",
+        "triangles": 26068
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        2.493446825224537,
+        3.4788883117161773,
+        10.142501354995051
+      ],
+      "normals": "smoothed",
+      "sha256": "276f9cf5037381a1be1fc736d48b1d4fb081dbf445ad8eaec0c788a4ae6f588a",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/upper_arm_so101_v1.stl",
+      "source_sha256": "475056e03a17e71919b82fd88ab9a0b898ab50164f2a7943652a6b2941bb2d4f"
+    },
+    "Simulation/SO101/assets/waveshare_mounting_plate_so101_v2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.025499999523162842,
+          0.020999999716877937,
+          0.007600000128149986
+        ],
+        "aabb_min": [
+          -0.025499999523162842,
+          -0.020999999716877937,
+          0.0
+        ],
+        "area": 0.0053452717859928615,
+        "centroid": [
+          5.47969619940703e-19,
+          -8.134856670776975e-06,
+          0.0024458155545487702
+        ],
+        "digest": "5f6af739d281e308d4a68a35569f1b018fdb01463f119df0d1058f27ebe1bbb9",
+        "triangles": 1254
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        0.0,
+        2.497480010923411,
+        2.5024481267545102
+      ],
+      "normals": "smoothed",
+      "sha256": "097788bb68567e51ca8be6eb6a2ab2945c427c089ac9392c98e97f1c839fb017",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/waveshare_mounting_plate_so101_v2.stl",
+      "source_sha256": "e197e24005a07d01bbc06a8c42311664eaeda415bf859f68fa247884d0f1a6e9"
+    },
+    "Simulation/SO101/assets/wrist_camera_mount_so101_v1.glb": {
+      "geometry": {
+        "aabb_max": [
+          2.0,
+          -3.5,
+          35.0
+        ],
+        "aabb_min": [
+          -64.09333801269531,
+          -46.09295654296875,
+          -9.102983463044924e-15
+        ],
+        "area": 6885.255098179739,
+        "centroid": [
+          -26.65279832674939,
+          -30.072041034239103,
+          16.986591792559757
+        ],
+        "digest": "50cc3973355a389dcb76bc1f95f3f63d0c9ba2c6b8be28a82814c573073d643a",
+        "triangles": 3476
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        4.0903419903783185,
+        5.001564473835684,
+        5.003905408243311
+      ],
+      "normals": "smoothed",
+      "sha256": "ec9efa32d7bfce2e6817933177d70603757cfb461339e69e7039d65b43828f1d",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/wrist_camera_mount_so101_v1.stl",
+      "source_sha256": "e17a626158951ac8cdf8d960962c1a3c8bf23b64635a02f88b62016fe895cef8"
+    },
+    "Simulation/SO101/assets/wrist_camera_so101_v1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.01600000075995922,
+          0.01600000075995922,
+          0.02630000002682209
+        ],
+        "aabb_min": [
+          -0.01600000075995922,
+          -0.01600000075995922,
+          -0.006599999964237213
+        ],
+        "area": 0.005165211633453191,
+        "centroid": [
+          0.00025418297235402346,
+          0.00046930840549796326,
+          0.0060402173593107795
+        ],
+        "digest": "98b1336916b2c26a2be509a85892f0fb9b13968ee056eeed755c30182f1e51a1",
+        "triangles": 2575
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.6034202551307313,
+        4.3932094920501275,
+        6.9251835691569585
+      ],
+      "normals": "smoothed",
+      "sha256": "4968a8ddca2831b9efc634dbaf1819377ad6ef665dcc0b27307286f08ceba20f",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/wrist_camera_so101_v1.stl",
+      "source_sha256": "1147857bb136876c81f98d18b533342bae2383f0e23bec216064c9f093bd3577"
+    },
+    "Simulation/SO101/assets/wrist_roll_follower_so101_v1.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.029999999329447746,
+          0.027781786397099495,
+          0.10537499934434891
+        ],
+        "aabb_min": [
+          -0.03519999980926514,
+          -0.02421821467578411,
+          -5.029354724683799e-05
+        ],
+        "area": 0.01868538767726521,
+        "centroid": [
+          -0.010055700828808896,
+          -0.0004522586928312465,
+          0.029382965327952204
+        ],
+        "digest": "d183ba87d3c61511034d6ebe8a7e91562bbb831d8666d1dc3ca93900bc2c1e65",
+        "triangles": 28796
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.8306995517171945,
+        2.9853049090256514,
+        10.751465502020459
+      ],
+      "normals": "smoothed",
+      "sha256": "14500fffc14e6b1d777710ec1459f2bf4e022ccde0de78ff59e16e5f7690995e",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/wrist_roll_follower_so101_v1.stl",
+      "source_sha256": "4b17b410a12d64ec39554abc3e8054d8a97384b2dc4a8d95a5ecb2a93670f5f4"
+    },
+    "Simulation/SO101/assets/wrist_roll_pitch_so101_v2.glb": {
+      "geometry": {
+        "aabb_max": [
+          0.03519999980926514,
+          0.015659751370549202,
+          0.03999767825007439
+        ],
+        "aabb_min": [
+          -0.02710000053048134,
+          -0.019999999552965164,
+          -0.03782838582992554
+        ],
+        "area": 0.018033293621931706,
+        "centroid": [
+          0.005498695611313424,
+          -0.0003116505131606361,
+          -0.0017153338159753893
+        ],
+        "digest": "80df0a1d7d6af68a0477849a97a372335c20279948980c47a10d6609974489cb",
+        "triangles": 53994
+      },
+      "materials": "meshkit",
+      "meshkit": "0.1.0",
+      "normal_deviation": [
+        1.8026099642196165,
+        3.2879778372049677,
+        10.192738994791837
+      ],
+      "normals": "smoothed",
+      "sha256": "302e8205af34b5fb982e9b1f67f96c2046bfbbcfce81ae77a1675e51abee4413",
+      "smooth_angle": 30.0,
+      "source": "Simulation/SO101/assets/wrist_roll_pitch_so101_v2.stl",
+      "source_sha256": "6c7ec5525b4d8b9e397a30ab4bb0037156a5d5f38a4adf2c7d943d6c56eda5ae"
+    }
+  },
+  "schema": 2
+}

@@ -19,13 +19,13 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="assets/Base.stl"/>
+        <mesh filename="assets/Base.glb"/>
       </geometry>
       <material name="3d_printed"/>
     </visual>
     <visual>
       <geometry>
-        <mesh filename="assets/Base_Motor.stl"/>
+        <mesh filename="assets/Base_Motor.glb"/>
       </geometry>
       <material name="sts3215"/>
     </visual>
@@ -45,13 +45,13 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="assets/Rotation_Pitch.stl"/>
+        <mesh filename="assets/Rotation_Pitch.glb"/>
       </geometry>
       <material name="3d_printed"/>
     </visual>
     <visual>
       <geometry>
-        <mesh filename="assets/Rotation_Pitch_Motor.stl"/>
+        <mesh filename="assets/Rotation_Pitch_Motor.glb"/>
       </geometry>
       <material name="sts3215"/>
     </visual>
@@ -71,13 +71,13 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="assets/Upper_Arm.stl"/>
+        <mesh filename="assets/Upper_Arm.glb"/>
       </geometry>
       <material name="3d_printed"/>
     </visual>
     <visual>
       <geometry>
-        <mesh filename="assets/Upper_Arm_Motor.stl"/>
+        <mesh filename="assets/Upper_Arm_Motor.glb"/>
       </geometry>
       <material name="sts3215"/>
     </visual>
@@ -97,13 +97,13 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="assets/Lower_Arm.stl"/>
+        <mesh filename="assets/Lower_Arm.glb"/>
       </geometry>
       <material name="3d_printed"/>
     </visual>
     <visual>
       <geometry>
-        <mesh filename="assets/Lower_Arm_Motor.stl"/>
+        <mesh filename="assets/Lower_Arm_Motor.glb"/>
       </geometry>
       <material name="sts3215"/>
     </visual>
@@ -123,13 +123,13 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="assets/Wrist_Pitch_Roll.stl"/>
+        <mesh filename="assets/Wrist_Pitch_Roll.glb"/>
       </geometry>
       <material name="3d_printed"/>
     </visual>
     <visual>
       <geometry>
-        <mesh filename="assets/Wrist_Pitch_Roll_Motor.stl"/>
+        <mesh filename="assets/Wrist_Pitch_Roll_Motor.glb"/>
       </geometry>
       <material name="sts3215"/>
     </visual>
@@ -149,13 +149,13 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="assets/Fixed_Jaw.stl"/>
+        <mesh filename="assets/Fixed_Jaw.glb"/>
       </geometry>
       <material name="3d_printed"/>
     </visual>
     <visual>
       <geometry>
-        <mesh filename="assets/Fixed_Jaw_Motor.stl"/>
+        <mesh filename="assets/Fixed_Jaw_Motor.glb"/>
       </geometry>
       <material name="sts3215"/>
     </visual>
@@ -170,7 +170,7 @@
     </inertial>
     <visual>
       <geometry>
-        <mesh filename="assets/Moving_Jaw.stl"/>
+        <mesh filename="assets/Moving_Jaw.glb"/>
       </geometry>
       <material name="3d_printed"/>
     </visual>
